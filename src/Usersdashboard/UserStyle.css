@@ -1,0 +1,31 @@
+
+.body{
+ margin:20px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+
+}
+
+.add{
+  height:20px;
+  width:50px;
+  margin-top:20px;
+  border-radius: 5px;
+}
+
+.tableHeadRow{
+    display:flex;
+    justify-content: space-between;
+}
+
+/* .input1{ */
+    /* display:flex;
+    flex-wrap: wrap;
+} */
+
+.button {
+   margin-right: 20px;
+}
